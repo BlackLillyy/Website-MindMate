@@ -101,9 +101,7 @@ function updateWelcomeGreeting() {
 updateDashboardDate();
 updateWelcomeGreeting();
 
-// ==============================
 // USER NAME & WELCOME POPUP
-// ==============================
 
 function getUserProfile() {
     try {
