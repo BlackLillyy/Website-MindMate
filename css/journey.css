@@ -426,3 +426,62 @@ body.dark-mode .journey-footer {
         height: 240px;
     }
 }
+
+.assessment-history-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.assessment-history-item {
+    padding: 18px;
+    border: 1px solid #eeeaf5;
+    border-radius: 12px;
+    background: #faf9fd;
+}
+
+.assessment-history-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 12px;
+    margin-bottom: 10px;
+}
+
+.assessment-history-info h3 {
+    font-size: 15px;
+    margin: 0 0 6px;
+}
+
+.assessment-history-info small {
+    color: #888;
+    font-size: 12px;
+}
+
+.assessment-score {
+    font-size: 12px;
+    font-weight: 600;
+    white-space: nowrap;
+    color: #8e7bd4;
+}
+
+.assessment-history-item p {
+    font-size: 13px;
+    line-height: 1.6;
+    color: #77718f;
+    margin: 0;
+}
+
+body.dark-mode .assessment-history-item {
+    background: #302d40;
+    border-color: #484359;
+}
+
+body.dark-mode .assessment-history-info h3 {
+    color: #f4f1fa;
+}
+
+body.dark-mode .assessment-history-item p {
+    color: #b9b3ca;
+}

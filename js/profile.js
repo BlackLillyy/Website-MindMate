@@ -17,13 +17,6 @@ document.addEventListener("DOMContentLoaded", function () {
         }
     }
 
-    const profile = {
-        name: document.getElementById("profileName").value.trim(),
-        email: document.getElementById("profileEmail").value.trim()
-    };
-
-    localStorage.setItem("userProfile", JSON.stringify(profile));
-
     function getInitials(name) {
         const words = name.trim().split(/\s+/);
 

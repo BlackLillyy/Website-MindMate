@@ -3,7 +3,7 @@
 
 MindMate merupakan aplikasi berbasis web yang dirancang untuk membantu mahasiswa memantau dan memahami kondisi kesehatan mental mereka, khususnya dalam menghadapi aktivitas akademik dan kehidupan sehari-hari.
 
-Aplikasi ini menyediakan berbagai fitur yang membantu mahasiswa mengenali pola emosional, memantau beban akademik, serta melakukan refleksi terhadap kondisi kesehatan mental melalui self-assessment dan pencatatan suasana hati.
+Aplikasi ini menyediakan berbagai fitur untuk membantu mahasiswa mengenali pola emosional, memantau beban akademik, serta melakukan refleksi terhadap kondisi kesehatan mental melalui self-assessment dan pencatatan suasana hati.
 
 MindMate bertujuan untuk meningkatkan kesadaran mahasiswa terhadap pentingnya menjaga kesehatan mental melalui platform yang sederhana, interaktif, dan mudah digunakan.
 
@@ -12,10 +12,10 @@ MindMate bertujuan untuk meningkatkan kesadaran mahasiswa terhadap pentingnya me
 ## ✨ Fitur Utama
 
 ### 1. Dashboard
-Menampilkan ringkasan kondisi pengguna, seperti catatan suasana hati, aktivitas akademik, dan akses cepat menuju fitur-fitur aplikasi.
+Menampilkan ringkasan kondisi pengguna, seperti catatan suasana hati, aktivitas akademik, dan akses cepat menuju fitur aplikasi.
 
 ### 2. Self-Assessment
-Memungkinkan pengguna melakukan refleksi terhadap kondisi emosional dan mental melalui serangkaian pertanyaan.
+Memungkinkan pengguna melakukan refleksi terhadap kondisi emosional dan tekanan akademik melalui serangkaian pertanyaan. Sistem menghitung skor berdasarkan jawaban pengguna dan menyimpan hasil assessment sebagai riwayat.
 
 ### 3. Mood Tracker
 Membantu pengguna mencatat suasana hati sehari-hari serta mengamati perubahan pola emosional dari waktu ke waktu.
@@ -24,10 +24,10 @@ Membantu pengguna mencatat suasana hati sehari-hari serta mengamati perubahan po
 Membantu pengguna mengelola tugas akademik, memantau tenggat waktu, dan mencatat beban kegiatan perkuliahan.
 
 ### 5. Stress Radar
-Menyajikan gambaran visual mengenai faktor-faktor yang berpotensi memengaruhi tingkat stres berdasarkan data yang dimasukkan pengguna.
+Menyajikan gambaran visual mengenai faktor-faktor yang berpotensi memengaruhi tingkat stres berdasarkan data pengguna.
 
 ### 6. Mental Health Journey
-Menampilkan riwayat perjalanan kesehatan mental pengguna melalui catatan mood dan hasil self-assessment.
+Menampilkan perjalanan kesehatan mental pengguna melalui visualisasi data mood dan riwayat Self-Assessment. Pengguna dapat melihat kembali hasil refleksi yang pernah dilakukan.
 
 ### 7. Early Warning
 Memberikan informasi atau peringatan berdasarkan pola data yang tercatat agar pengguna lebih memperhatikan kondisi kesehatan mentalnya.
@@ -64,7 +64,6 @@ MindMate dikembangkan menggunakan beberapa teknologi berikut:
 - **HTML5** — Membangun struktur halaman aplikasi.
 - **CSS3** — Mengatur tampilan, desain, dan layout aplikasi.
 - **JavaScript** — Mengelola logika dan interaksi aplikasi.
-- **Bootstrap** — Membantu proses pengembangan antarmuka.
 - **Chart.js** — Menampilkan visualisasi data dalam bentuk grafik.
 - **Local Storage** — Menyimpan data pengguna secara lokal pada browser.
 
@@ -72,10 +71,10 @@ MindMate dikembangkan menggunakan beberapa teknologi berikut:
 
 ## 📂 Struktur Project
 
-Project ini disusun menggunakan file HTML, CSS, dan JavaScript yang saling terhubung.
+Project MindMate disusun menggunakan file HTML, CSS, dan JavaScript yang saling terhubung.
 
 ```text
-MindMate/
+Website-MindMate/
 │
 ├── assets/
 │   └── logo.png
@@ -118,31 +117,32 @@ MindMate/
 ├── script.js
 ├── style.css
 └── README.md
+```
 
-Keterangan folder:
+### Keterangan Struktur Folder
 
-assets/ — Menyimpan aset visual aplikasi, seperti logo.
-css/ — Menyimpan stylesheet untuk masing-masing halaman.
-js/ — Menyimpan JavaScript untuk mengatur fungsionalitas setiap fitur.
-pages/ — Menyimpan halaman HTML selain halaman utama.
-index.html — Halaman utama aplikasi.
-script.js — Mengatur interaksi dan fungsionalitas utama aplikasi.
-style.css — Mengatur styling utama aplikasi.
-README.md — Dokumentasi project MindMate.
+- `assets/` — Menyimpan aset visual aplikasi, seperti logo.
+- `css/` — Menyimpan stylesheet untuk masing-masing halaman.
+- `js/` — Menyimpan JavaScript untuk mengatur fungsionalitas setiap fitur.
+- `pages/` — Menyimpan halaman HTML selain halaman utama.
+- `index.html` — Halaman utama aplikasi.
+- `script.js` — Mengatur interaksi dan fungsionalitas utama aplikasi.
+- `style.css` — Mengatur styling utama aplikasi.
+- `README.md` — Dokumentasi project MindMate.
 
 ---
 
-🚀Cara Menjalankan Project
+## 🚀 Cara Menjalankan Project
 
 Untuk menjalankan MindMate secara lokal, ikuti langkah-langkah berikut.
 
-Persyaratan
+### Persyaratan
 
 - Visual Studio Code.
 - Ekstensi Live Server.
 - Web browser.
 
-Instalasi
+### Instalasi
 
 1. Clone repository:
 
@@ -168,7 +168,7 @@ Instalasi
 
 ## 💾 Penyimpanan Data
 
-Saat ini, MindMate menggunakan **Local Storage** sebagai media penyimpanan data pada browser.
+MindMate menggunakan **Local Storage** sebagai media penyimpanan data pada browser.
 
 Dengan Local Storage, data tertentu dapat tetap tersimpan meskipun halaman aplikasi dimuat ulang.
 
@@ -181,6 +181,8 @@ Data yang disimpan meliputi:
 - Data tugas akademik.
 - Riwayat notifikasi.
 - Status Daily Reminder.
+
+Hasil Self-Assessment disimpan sebagai riwayat dan dapat ditampilkan kembali melalui halaman Mental Health Journey.
 
 Karena menggunakan Local Storage, data hanya tersimpan pada browser dan perangkat yang digunakan. Data belum dapat disinkronkan secara otomatis ke perangkat lain.
 
@@ -206,7 +208,7 @@ Sistem ini memiliki beberapa kemampuan, yaitu:
 
 ## ⚠️ Batasan Sistem
 
-MindMate saat ini masih berada pada tahap pengembangan prototype berbasis front-end. Oleh karena itu, terdapat beberapa batasan sistem:
+MindMate saat ini masih berada pada tahap prototype berbasis front-end. Oleh karena itu, terdapat beberapa batasan sistem:
 
 - Belum menggunakan backend dan database.
 - Belum memiliki sistem autentikasi pengguna yang terintegrasi.

@@ -9,7 +9,6 @@ const darkMode = document.getElementById("darkMode");
 
 const successMessage = document.getElementById("successMessage");
 
-// LOAD SETTINGS
 function loadSettings() {
 
     const profile = JSON.parse(
@@ -35,7 +34,6 @@ function loadSettings() {
     applyDarkMode();
 }
 
-// SAVE PROFILE
 profileForm.addEventListener("submit", function(event) {
 
     event.preventDefault();
@@ -58,7 +56,6 @@ profileForm.addEventListener("submit", function(event) {
     showMessage("Profil berhasil disimpan!");
 });
 
-// SAVE PREFERENCES
 function savePreferences() {
 
     const preferences = {
@@ -75,28 +72,10 @@ function savePreferences() {
     applyDarkMode();
 }
 
-function savePreferences() {
-
-    const preferences = {
-        taskNotification: taskNotification.checked,
-        moodNotification: moodNotification.checked,
-        darkMode: darkMode.checked
-    };
-
-    localStorage.setItem(
-        "userPreferences",
-        JSON.stringify(preferences)
-    );
-
-    applyDarkMode();
-}
-
-// LISTEN TO CHANGES
 taskNotification.addEventListener("change", savePreferences);
 moodNotification.addEventListener("change", savePreferences);
 darkMode.addEventListener("change", savePreferences);
 
-// DARK MODE
 function applyDarkMode() {
 
     if (darkMode.checked) {
@@ -106,7 +85,6 @@ function applyDarkMode() {
     }
 }
 
-// MESSAGE
 function showMessage(message, isError = false) {
 
     successMessage.textContent = message;
@@ -120,5 +98,4 @@ function showMessage(message, isError = false) {
     }, 3000);
 }
 
-// INITIALIZE
 loadSettings();

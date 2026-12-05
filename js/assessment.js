@@ -6,8 +6,8 @@ assessmentForm.addEventListener("submit", function(event) {
 
     let totalScore = 0;
     const totalQuestions = 5;
+    const answers = {};
 
-    // Mengambil jawaban pengguna
     for (let i = 1; i <= totalQuestions; i++) {
 
         const answer = document.querySelector(
@@ -20,9 +20,9 @@ assessmentForm.addEventListener("submit", function(event) {
         }
 
         totalScore += Number(answer.value);
+        answers[`q${i}`] = Number(answer.value);
     }
 
-    // Menentukan hasil refleksi
     let title = "";
     let description = "";
 
@@ -57,7 +57,40 @@ assessmentForm.addEventListener("submit", function(event) {
 
     }
 
-    // Menampilkan hasil
+    let assessmentHistory = [];
+
+    try {
+        assessmentHistory = JSON.parse(
+            localStorage.getItem("assessmentHistory")
+        ) || [];
+    } catch (error) {
+        console.error("Gagal membaca riwayat assessment:", error);
+    }
+
+    const now = new Date();
+
+    const newAssessment = {
+        id: Date.now(),
+        date: [
+            now.getFullYear(),
+            String(now.getMonth() + 1).padStart(2, "0"),
+            String(now.getDate()).padStart(2, "0")
+        ].join("-"),
+
+        timestamp: now.toISOString(),
+        answers: answers,
+        totalScore: totalScore,
+        title: title,
+        description: description
+    };
+
+    assessmentHistory.unshift(newAssessment);
+
+    localStorage.setItem(
+        "assessmentHistory",
+        JSON.stringify(assessmentHistory)
+    );
+
     document.getElementById("resultTitle").textContent = title;
 
     document.getElementById("resultDescription").textContent =

@@ -341,6 +341,85 @@ function initializeJourney() {
     renderMoodChart();
     renderMoodDistribution();
     renderReflection();
+    renderAssessmentHistory();
+}
+
+function renderAssessmentHistory() {
+
+    const container = document.getElementById(
+        "assessmentHistoryList"
+    );
+
+    let assessmentHistory = [];
+
+    try {
+        assessmentHistory = JSON.parse(
+            localStorage.getItem("assessmentHistory")
+        ) || [];
+    } catch (error) {
+        console.error("Gagal membaca riwayat assessment:", error);
+    }
+
+    if (assessmentHistory.length === 0) {
+
+        container.innerHTML = `
+            <p class="empty-message">
+                Belum ada riwayat assessment.
+                Coba lakukan self-assessment untuk memulai refleksimu.
+            </p>
+        `;
+
+        return;
+    }
+
+    container.innerHTML = assessmentHistory.map(item => {
+
+        const date = new Date(
+            item.timestamp || item.date
+        );
+
+        const formattedDate = date.toLocaleDateString("id-ID", {
+            day: "numeric",
+            month: "long",
+            year: "numeric"
+        });
+
+        return `
+            <div class="assessment-history-item">
+
+                <div class="assessment-history-info">
+
+                    <div>
+                        <h3>${escapeAssessmentHTML(item.title)}</h3>
+                        <small>${formattedDate}</small>
+                    </div>
+
+                    <span class="assessment-score">
+                        Skor: ${Number(item.totalScore)}
+                    </span>
+
+                </div>
+
+                <p>
+                    ${escapeAssessmentHTML(item.description)}
+                </p>
+
+            </div>
+        `;
+
+    }).join("");
+}
+
+function escapeAssessmentHTML(value) {
+
+    return String(value ?? "").replace(/[&<>"']/g, char => ({
+        "&": "&amp;",
+        "<": "&lt;",
+        ">": "&gt;",
+        '"': "&quot;",
+        "'": "&#039;"
+    })[char]);
+
 }
 
 initializeJourney();
