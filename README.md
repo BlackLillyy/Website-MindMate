@@ -122,34 +122,27 @@ MindMate/
 Keterangan folder:
 
 assets/ — Menyimpan aset visual aplikasi, seperti logo.
-
 css/ — Menyimpan stylesheet untuk masing-masing halaman.
-
 js/ — Menyimpan JavaScript untuk mengatur fungsionalitas setiap fitur.
-
 pages/ — Menyimpan halaman HTML selain halaman utama.
-
 index.html — Halaman utama aplikasi.
-
 script.js — Mengatur interaksi dan fungsionalitas utama aplikasi.
-
 style.css — Mengatur styling utama aplikasi.
-
 README.md — Dokumentasi project MindMate.
 
 ---
 
-## 🚀 Cara Menjalankan Project
+🚀Cara Menjalankan Project
 
 Untuk menjalankan MindMate secara lokal, ikuti langkah-langkah berikut.
 
-### Persyaratan
+Persyaratan
 
 - Visual Studio Code.
 - Ekstensi Live Server.
 - Web browser.
 
-### Instalasi
+Instalasi
 
 1. Clone repository:
 
