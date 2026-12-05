@@ -96,7 +96,7 @@
                 <div class="avatar">AN</div>
 
                 <div class="profile-info">
-                    <strong id="sidebarProfileName">Alhayu</strong>
+                    <strong id="sidebarProfileName">Pengguna</strong>
                     <span>Mahasiswa</span>
                 </div>
             </a>
@@ -116,12 +116,31 @@
 
             <div class="topbar-actions">
 
-              <button class="icon-button notification">
-                    ♧
-                    <i></i>
-                </button>
+                <div class="notification-wrapper">
 
-            </div>  
+                    <button class="icon-button notification" id="notificationBtn">
+                        ♧
+                        <span class="notification-badge" id="notificationBadge" hidden>0</span>
+                    </button>
+
+                    <div class="notification-dropdown" id="notificationDropdown">
+
+                        <div class="notification-header">
+                            <h3>Notifications</h3>
+                            <button id="markAllRead">Mark all as read</button>
+                        </div>
+
+                        <div class="notification-list" id="notificationList">
+                            <p class="empty-notification">
+                                Belum ada notifikasi.
+                            </p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
         </header>
 
         <section class="welcome-row">
@@ -196,9 +215,11 @@
                 </p>
             </div>
 
-            <span class="date-chip">
-                Minggu ini <span>⌄</span>
-            </span>
+            <select id="periodFilter" class="date-chip">
+                <option value="week">Minggu ini</option>
+                <option value="month">Bulan ini</option>
+                <option value="all">Semua waktu</option>
+            </select>
 
         </section>
 
@@ -524,5 +545,6 @@
 </div>
 
 <script src="script.js"></script>
+<script src="js/notif.js"></script>
 </body>
 </html>

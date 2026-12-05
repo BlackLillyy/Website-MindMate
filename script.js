@@ -82,6 +82,8 @@ function updateWelcomeGreeting() {
     if (!greetingElement) return;
 
     const hour = new Date().getHours();
+    const profile = getUserProfile();
+    const name = profile.name || "Pengguna";
 
     let greeting;
 
@@ -95,11 +97,29 @@ function updateWelcomeGreeting() {
         greeting = "Selamat malam";
     }
 
-    greetingElement.textContent = `${greeting}, Alhayu!`;
+    greetingElement.textContent = `${greeting}, ${name}!`;
 }
 
 updateDashboardDate();
 updateWelcomeGreeting();
+
+const periodFilter = document.getElementById("periodFilter");
+
+if (periodFilter) {
+    periodFilter.addEventListener("change", function () {
+
+        const selectedPeriod = this.value;
+
+        window.dispatchEvent(
+            new CustomEvent("dashboardPeriodChanged", {
+                detail: {
+                    period: selectedPeriod
+                }
+            })
+        );
+
+    });
+}
 
 // USER NAME & WELCOME POPUP
 
@@ -154,9 +174,10 @@ function initializeWelcomePopup() {
         };
 
         saveUserProfile(updatedProfile);
-
         greeting.textContent = `Hai, ${name}!`;
+        updateSidebarProfile();
         nameModal.hidden = true;
+        window.dispatchEvent(new Event("profileUpdated"));
     });
 }
 
@@ -164,7 +185,7 @@ initializeWelcomePopup();
 
 function updateSidebarProfile() {
     const profile = JSON.parse(localStorage.getItem("userProfile")) || {};
-    const name = profile.name || "Alhayu";
+    const name = profile.name || "Pengguna";
 
     const nameElement = document.getElementById("sidebarProfileName");
     const avatarElement = document.querySelector(".profile .avatar");
@@ -190,8 +211,17 @@ document.addEventListener("DOMContentLoaded", updateSidebarProfile);
 window.addEventListener("storage", function (event) {
     if (event.key === "userProfile") {
         updateSidebarProfile();
+        updateWelcomeGreeting();
     }
 });
 
 // Saat kembali ke Dashboard, termasuk lewat tombol Back
-window.addEventListener("pageshow", updateSidebarProfile);
+window.addEventListener("pageshow", function () {
+    updateSidebarProfile();
+    updateWelcomeGreeting();
+});
+
+window.addEventListener("profileUpdated", function () {
+    updateSidebarProfile();
+    updateWelcomeGreeting();
+});

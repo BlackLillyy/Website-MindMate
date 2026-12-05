@@ -1,176 +1,256 @@
 # MindMate 🌿
-### Student Mental Health Monitoring Web Application
+### Aplikasi Pemantauan Kesehatan Mental Mahasiswa Berbasis Web
 
-MindMate adalah aplikasi berbasis web yang dirancang untuk membantu mahasiswa memantau kondisi kesejahteraan mental, mengenali perubahan suasana hati, serta mengelola aktivitas akademik secara lebih terstruktur.
+MindMate merupakan aplikasi berbasis web yang dirancang untuk membantu mahasiswa memantau dan memahami kondisi kesehatan mental mereka, khususnya dalam menghadapi aktivitas akademik dan kehidupan sehari-hari.
 
-Melalui berbagai fitur yang saling terintegrasi, MindMate menyediakan ruang bagi mahasiswa untuk melakukan refleksi diri, memantau perjalanan suasana hati, dan memperoleh informasi seputar kesehatan mental.
+Aplikasi ini menyediakan berbagai fitur yang membantu mahasiswa mengenali pola emosional, memantau beban akademik, serta melakukan refleksi terhadap kondisi kesehatan mental melalui self-assessment dan pencatatan suasana hati.
 
-> **Note:** MindMate merupakan proyek pengembangan aplikasi berbasis web. Fitur pemantauan dan peringatan di dalamnya ditujukan sebagai alat refleksi awal, bukan sebagai alat diagnosis atau pengganti konsultasi profesional.
+MindMate bertujuan untuk meningkatkan kesadaran mahasiswa terhadap pentingnya menjaga kesehatan mental melalui platform yang sederhana, interaktif, dan mudah digunakan.
 
 ---
 
-## ✨ Features
+## ✨ Fitur Utama
 
 ### 1. Dashboard
-Halaman utama yang menampilkan ringkasan aktivitas dan kondisi pengguna, termasuk akses cepat ke berbagai fitur MindMate.
+Menampilkan ringkasan kondisi pengguna, seperti catatan suasana hati, aktivitas akademik, dan akses cepat menuju fitur-fitur aplikasi.
 
 ### 2. Self-Assessment
-Fitur penilaian mandiri untuk membantu pengguna merefleksikan kondisi dan perasaan yang sedang dialami.
+Memungkinkan pengguna melakukan refleksi terhadap kondisi emosional dan mental melalui serangkaian pertanyaan.
 
 ### 3. Mood Tracker
-Fitur pencatatan suasana hati harian yang memungkinkan pengguna menyimpan mood dan catatan pribadi.
+Membantu pengguna mencatat suasana hati sehari-hari serta mengamati perubahan pola emosional dari waktu ke waktu.
 
 ### 4. Academic Workload
-Fitur pengelolaan tugas akademik yang mencakup:
-- Menambahkan tugas.
-- Mengatur mata kuliah dan deadline.
-- Menentukan prioritas tugas.
-- Memantau status penyelesaian tugas.
+Membantu pengguna mengelola tugas akademik, memantau tenggat waktu, dan mencatat beban kegiatan perkuliahan.
 
 ### 5. Stress Radar
-Fitur visualisasi indikator aktivitas yang diambil dari catatan mood dan tugas akademik pengguna.
+Menyajikan gambaran visual mengenai faktor-faktor yang berpotensi memengaruhi tingkat stres berdasarkan data yang dimasukkan pengguna.
 
 ### 6. Mental Health Journey
-Fitur yang menyajikan rangkuman perjalanan suasana hati dan progres akademik pengguna dalam periode tertentu.
+Menampilkan riwayat perjalanan kesehatan mental pengguna melalui catatan mood dan hasil self-assessment.
 
 ### 7. Early Warning
-Fitur pengingat berbasis aturan sederhana untuk membantu pengguna memperhatikan pola mood dan beban tugas yang tercatat.
+Memberikan informasi atau peringatan berdasarkan pola data yang tercatat agar pengguna lebih memperhatikan kondisi kesehatan mentalnya.
 
 ### 8. Articles & Tips
-Halaman informasi yang menyediakan artikel seputar kesehatan mental, kehidupan akademik, self-care, dan produktivitas.
+Menyediakan informasi edukatif dan tips praktis seputar kesehatan mental serta kesejahteraan mahasiswa.
 
 ### 9. Counseling Service
-Halaman informasi layanan konseling yang dilengkapi formulir permintaan layanan sebagai bagian dari prototipe.
+Menyediakan tampilan antarmuka terkait layanan konseling sebagai bagian dari prototype aplikasi. Fitur ini belum terhubung dengan konselor profesional.
 
-### 10. Profile
-Fitur untuk melihat dan memperbarui informasi profil pengguna, seperti nama dan email.
+### 10. Notification System
+Menyediakan notifikasi internal untuk memberikan informasi dan pengingat kepada pengguna.
 
-### 11. Settings
-Fitur pengaturan preferensi pengguna, termasuk pilihan tampilan dark mode.
+Fitur ini mendukung:
+- Menampilkan daftar notifikasi.
+- Menampilkan jumlah notifikasi yang belum dibaca.
+- Menandai notifikasi sebagai sudah dibaca.
+- Menandai seluruh notifikasi sebagai sudah dibaca.
+- Menghapus notifikasi.
+- Menyimpan riwayat notifikasi menggunakan Local Storage.
 
----
+### 11. Daily Reminder
+Menghasilkan pengingat harian secara otomatis ketika pengguna membuka aplikasi. Sistem memeriksa tanggal untuk mencegah munculnya notifikasi yang sama lebih dari satu kali dalam sehari.
 
-## 🛠️ Tech Stack
-
-| Technology | Usage |
-|---|---|
-| HTML5 | Struktur halaman web |
-| CSS3 | Styling dan layout antarmuka |
-| JavaScript | Interaksi dan pengelolaan data |
-| Bootstrap | Framework pendukung antarmuka |
-| Chart.js | Visualisasi data |
-| Local Storage | Penyimpanan data pada browser |
+### 12. Profile & Settings
+Memungkinkan pengguna mengelola informasi profil dan preferensi aplikasi, termasuk pengaturan tampilan yang tersedia.
 
 ---
 
-## 📁 Project Structure
+## 🛠️ Teknologi yang Digunakan
+
+MindMate dikembangkan menggunakan beberapa teknologi berikut:
+
+- **HTML5** — Membangun struktur halaman aplikasi.
+- **CSS3** — Mengatur tampilan, desain, dan layout aplikasi.
+- **JavaScript** — Mengelola logika dan interaksi aplikasi.
+- **Bootstrap** — Membantu proses pengembangan antarmuka.
+- **Chart.js** — Menampilkan visualisasi data dalam bentuk grafik.
+- **Local Storage** — Menyimpan data pengguna secara lokal pada browser.
+
+---
+
+## 📂 Struktur Project
+
+Project ini disusun menggunakan file HTML, CSS, dan JavaScript yang saling terhubung.
 
 ```text
 MindMate/
 │
+├── assets/
+│   └── logo.png
+│
 ├── css/
-│   ├── assessment.css
-│   ├── mood-tracker.css
-│   ├── workload.css
-│   ├── stress-radar.css
-│   ├── mental-health-journey.css
-│   ├── early-warning.css
 │   ├── articles.css
+│   ├── assessment.css
 │   ├── counseling.css
+│   ├── journey.css
+│   ├── mood-tracker.css
+│   ├── profile.css
 │   ├── settings.css
-│   └── profile.css
+│   ├── stress-radar.css
+│   └── workload.css
 │
 ├── js/
-│   ├── assessment.js
-│   ├── mood-tracker.js
-│   ├── workload.js
-│   ├── stress-radar.js
-│   ├── mental-health-journey.js
-│   ├── early-warning.js
 │   ├── articles.js
+│   ├── assessment.js
 │   ├── counseling.js
+│   ├── journey.js
+│   ├── mood-tracker.js
+│   ├── notif.js
+│   ├── profile.js
 │   ├── settings.js
-│   └── profile.js
+│   ├── stress-radar.js
+│   └── workload.js
 │
 ├── pages/
-│   ├── assessment.html
-│   ├── mood-tracker.html
-│   ├── workload.html
-│   ├── stress-radar.html
-│   ├── journey.html
-│   ├── early-warning.html
 │   ├── articles.html
+│   ├── assessment.html
 │   ├── counseling.html
+│   ├── journey.html
+│   ├── mood-tracker.html
+│   ├── profile.html
 │   ├── settings.html
-│   └── profile.html
+│   ├── stress-radar.html
+│   └── workload.html
 │
 ├── index.html
-├── style.css
 ├── script.js
+├── style.css
 └── README.md
-```
+
+Keterangan folder:
+
+assets/ — Menyimpan aset visual aplikasi, seperti logo.
+
+css/ — Menyimpan stylesheet untuk masing-masing halaman.
+
+js/ — Menyimpan JavaScript untuk mengatur fungsionalitas setiap fitur.
+
+pages/ — Menyimpan halaman HTML selain halaman utama.
+
+index.html — Halaman utama aplikasi.
+
+script.js — Mengatur interaksi dan fungsionalitas utama aplikasi.
+
+style.css — Mengatur styling utama aplikasi.
+
+README.md — Dokumentasi project MindMate.
 
 ---
 
-## 🚀 Getting Started
+## 🚀 Cara Menjalankan Project
 
-1. Clone atau unduh repository MindMate.
-2. Buka folder proyek menggunakan Visual Studio Code.
-3. Jalankan file `index.html` menggunakan ekstensi **Live Server**.
-4. Aplikasi akan terbuka di browser.
+Untuk menjalankan MindMate secara lokal, ikuti langkah-langkah berikut.
+
+### Persyaratan
+
+- Visual Studio Code.
+- Ekstensi Live Server.
+- Web browser.
+
+### Instalasi
+
+1. Clone repository:
+
+   ```bash
+   git clone https://github.com/BlackLillyy/Website-MindMate.git
+   ```
+
+2. Masuk ke direktori project:
+
+   ```bash
+   cd Website-MindMate
+   ```
+
+3. Buka folder project menggunakan Visual Studio Code.
+
+4. Buka file `index.html`.
+
+5. Jalankan aplikasi menggunakan ekstensi Live Server.
+
+6. Aplikasi akan terbuka secara otomatis melalui browser.
 
 ---
 
-## 💾 Data Storage
+## 💾 Penyimpanan Data
 
-Pada tahap pengembangan saat ini, MindMate menggunakan **Browser Local Storage** untuk menyimpan beberapa data pengguna.
+Saat ini, MindMate menggunakan **Local Storage** sebagai media penyimpanan data pada browser.
+
+Dengan Local Storage, data tertentu dapat tetap tersimpan meskipun halaman aplikasi dimuat ulang.
 
 Data yang disimpan meliputi:
-- Mood history.
-- Academic tasks.
-- Counseling requests.
+
 - Informasi profil pengguna.
-- Preferensi pengguna, termasuk pengaturan tampilan.
+- Preferensi aplikasi.
+- Riwayat Mood Tracker.
+- Riwayat Self-Assessment.
+- Data tugas akademik.
+- Riwayat notifikasi.
+- Status Daily Reminder.
 
-Data tersimpan secara lokal pada browser yang digunakan. Data tidak otomatis tersinkronisasi antarperangkat atau antarbrowser.
-
----
-
-## ⚠️ Project Limitations
-
-MindMate masih berada dalam tahap pengembangan prototipe. Beberapa keterbatasannya adalah:
-
-- Belum menggunakan sistem autentikasi pengguna.
-- Belum terintegrasi dengan database.
-- Data masih disimpan menggunakan Local Storage.
-- Formulir konseling belum terhubung dengan penyedia layanan konseling.
-- Indikator Stress Radar dan Early Warning menggunakan aturan sederhana, bukan instrumen pengukuran klinis.
-- Hasil Self-Assessment tidak dimaksudkan untuk memberikan diagnosis psikologis.
-- Pengaturan preferensi dan profil masih bersifat lokal pada browser.
+Karena menggunakan Local Storage, data hanya tersimpan pada browser dan perangkat yang digunakan. Data belum dapat disinkronkan secara otomatis ke perangkat lain.
 
 ---
 
-## 🔮 Future Development
+## 🔔 Sistem Notifikasi
 
-Rencana pengembangan MindMate selanjutnya meliputi:
+MindMate memiliki sistem notifikasi internal untuk memberikan pengingat dan informasi kepada pengguna.
 
-- Implementasi sistem registrasi dan login.
-- Integrasi database menggunakan MySQL.
-- Pengembangan backend menggunakan PHP.
-- Penyempurnaan pengelolaan profil dan preferensi pengguna.
-- Pengembangan admin dashboard.
-- Integrasi layanan konseling.
+Sistem ini memiliki beberapa kemampuan, yaitu:
+
+- Menampilkan notifikasi melalui dropdown pada aplikasi.
+- Menampilkan jumlah notifikasi yang belum dibaca.
+- Menandai notifikasi sebagai sudah dibaca.
+- Menandai seluruh notifikasi sebagai sudah dibaca.
+- Menghapus notifikasi.
+- Menyimpan riwayat notifikasi menggunakan Local Storage.
+- Membuat Daily Reminder secara otomatis ketika aplikasi dibuka.
+
+**Catatan:** Daily Reminder hanya berjalan ketika pengguna membuka aplikasi. Sistem belum mendukung notifikasi otomatis ketika website dalam keadaan tertutup atau push notification.
+
+---
+
+## ⚠️ Batasan Sistem
+
+MindMate saat ini masih berada pada tahap pengembangan prototype berbasis front-end. Oleh karena itu, terdapat beberapa batasan sistem:
+
+- Belum menggunakan backend dan database.
+- Belum memiliki sistem autentikasi pengguna yang terintegrasi.
+- Penyimpanan data masih menggunakan Local Storage.
+- Data belum dapat disinkronkan antarperangkat.
+- Hasil Self-Assessment digunakan sebagai sarana refleksi pribadi, bukan diagnosis klinis.
+- Stress Radar dan Early Warning memberikan informasi berdasarkan data aplikasi, bukan hasil pemeriksaan profesional.
+- Counseling Service masih berupa prototype dan belum menyediakan akses langsung kepada konselor profesional.
+- Sistem notifikasi masih terbatas pada notifikasi internal aplikasi.
+
+MindMate tidak ditujukan untuk menggantikan layanan kesehatan mental profesional maupun konsultasi medis.
+
+---
+
+## 🔮 Pengembangan Selanjutnya
+
+Beberapa pengembangan yang berpotensi dilakukan pada versi berikutnya meliputi:
+
+- Integrasi backend dan database.
+- Pengembangan pengelolaan dan sinkronisasi data.
+- Pengembangan laporan kesehatan mental yang lebih komprehensif.
+- Integrasi dengan layanan konseling profesional.
+- Peningkatan fungsionalitas sistem notifikasi.
 - Peningkatan keamanan dan privasi data pengguna.
 
 ---
 
-## 👩‍💻 Developer
+## 👩‍💻 Pengembang
 
-**Alhayu Navisa Nuha**  
-Informatics Engineering Student
+**Alhayu Navisa Nuha**
+
+Project ini dikembangkan sebagai aplikasi berbasis web yang berfokus pada pemantauan kesehatan mental mahasiswa.
+
+GitHub: [@BlackLillyy](https://github.com/BlackLillyy)
 
 ---
 
-## 📄 License
+## 📄 Lisensi
 
-This project is developed for educational and academic purposes.
+Project ini dikembangkan untuk keperluan pembelajaran dan akademik.

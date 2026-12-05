@@ -74,6 +74,8 @@ document.addEventListener("DOMContentLoaded", function () {
 
         localStorage.setItem("userProfile", JSON.stringify(updatedProfile));
 
+        window.dispatchEvent(new Event("profileUpdated"));
+
         renderProfile();
         message.textContent = "Perubahan profil berhasil disimpan.";
     });
